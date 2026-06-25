@@ -1,0 +1,150 @@
+.todoItem {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: #ffffff;
+    border: 1px solid #f2e9e1;
+    padding: 1.2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.todoItem:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    border-color: #fca186;
+}
+
+/* Completion state background and border changes */
+.completed {
+    background: #faf6f2;
+    border-color: #e6dfd7;
+}
+
+/* Custom Checkbox and Title Row */
+.todoCheckboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+.todoCheckbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fca186;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: #ffffff;
+}
+
+.todoCheckbox:checked {
+    background-color: #ff5e36;
+    border-color: #ff5e36;
+}
+
+.todoCheckbox:checked::after {
+    content: "";
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 2px;
+}
+
+.todoTitle {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #4a3f35;
+    transition: all 0.2s ease;
+    flex: 1;
+}
+
+.completed .todoTitle {
+    color: #c4b9ae;
+    text-decoration: line-through;
+}
+
+/* Metadata formatting (Category and Date) */
+.todoMetadata {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.8rem;
+}
+
+.todoCategory {
+    background: #fff0eb;
+    color: #ff5e36;
+    padding: 0.25rem 0.6rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.todoDate {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: #a39589;
+}
+
+/* Action Button Layout */
+.todoActions {
+    display: flex;
+    gap: 0.5rem;
+    position: absolute;
+    right: 1.2rem;
+    top: 1.2rem;
+}
+
+.todoBtn {
+    background: #fcf9f6;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #4a3f35;
+}
+
+.todoEditBtn:hover {
+    background: #e6f7ff;
+    color: #1890ff;
+}
+
+.todoDeleteBtn:hover {
+    background: #fff0eb;
+    color: #ff5e36;
+}
+
+/* Inline Edit Input inside TodoItem */
+.inlineEditInput {
+    flex: 1;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    border: 2px solid #ff5e36;
+    background: #ffffff;
+    color: #4a3f35;
+    font-size: 1rem;
+    outline: none;
+    font-weight: 600;
+}

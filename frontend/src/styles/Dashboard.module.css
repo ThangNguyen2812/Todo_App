@@ -1,0 +1,375 @@
+.container {
+    min-height: 100vh;
+    background-color: #a2dec3; /* Mint green background */
+    color: #4a3f35;
+    font-family: 'Inter', 'Outfit', sans-serif;
+    padding: 2rem 1rem;
+}
+
+.content {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* White card section */
+.section {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.section h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ff5e36;
+}
+
+.flexGroup {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Light cream inputs */
+.input {
+    flex: 1;
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    border: none;
+    background: #fcf9f6;
+    color: #4a3f35;
+    font-size: 0.95rem;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+.input::placeholder {
+    color: #e0d5cb;
+}
+
+.input:focus {
+    background: #f7f1eb;
+}
+
+.select {
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    border: none;
+    background: #fcf9f6;
+    color: #4a3f35;
+    font-size: 0.95rem;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+.select:focus {
+    background: #f7f1eb;
+}
+
+.select option {
+    background: #ffffff;
+    color: #4a3f35;
+}
+
+/* Pill-shaped solid orange buttons */
+.button {
+    padding: 0.8rem 1.6rem;
+    background: #ff5e36;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+/* Todos list item styling */
+.list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.listItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fcf9f6;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    transition: background-color 0.2s;
+}
+
+.listItem:hover {
+    background: #f7f1eb;
+}
+
+.todoTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #4a3f35;
+}
+
+.todoCompleted {
+    color: #c4b9ae;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.deleteBtn {
+    background: #ffebe6;
+    color: #ff5e36;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.deleteBtn:hover {
+    background: #ffd1c5;
+}
+
+/* Categories Section cards */
+.categoriesSection {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.categoriesSection h4 {
+    margin-top: 0;
+    margin-bottom: 1.2rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ff5e36;
+}
+
+.smallInput {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+    border-radius: 12px;
+}
+
+.smallButton {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.9rem;
+    border-radius: 25px;
+}
+
+.categoriesList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Sweet peach/coral chip tags */
+.categoryChip {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ffebe6;
+    border: 1px solid #ffd1c5;
+    padding: 0.4rem 0.9rem;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #ff5e36;
+}
+
+.chipDeleteBtn {
+    background: transparent;
+    border: none;
+    color: #ff5e36;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.chipDeleteBtn:hover {
+    opacity: 1;
+}
+
+/* Filter & Sort Controls Row */
+.controlsRow {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0eae4;
+}
+
+.controlGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.controlLabel {
+    font-size: 0.9rem;
+    color: #8c7e73;
+    font-weight: 600;
+}
+
+.controlSelect {
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    border: none;
+    background: #fcf9f6;
+    color: #4a3f35;
+    font-size: 0.85rem;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+.controlSelect:focus {
+    background: #f7f1eb;
+}
+
+.sortOrderBtn {
+    background: transparent;
+    border: none;
+    color: #ff5e36;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 0.2rem 0.5rem;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.2s;
+}
+
+.sortOrderBtn:hover {
+    opacity: 0.8;
+}
+
+/* Actions area inside Todo list item */
+.todoActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.todoDate {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.8rem;
+    color: #8c7e73;
+    background: #f7f1eb;
+    padding: 0.25rem 0.7rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.iconBtn {
+    background: transparent;
+    border: none;
+    color: #ff5e36;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.4rem;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.iconBtn:hover {
+    background-color: #ffebe6;
+}
+
+.inlineEditInput {
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    border: 1.5px solid #ff5e36;
+    background: #ffffff;
+    color: #4a3f35;
+    font-size: 1rem;
+    outline: none;
+    font-weight: 600;
+    width: 250px;
+}
+
+.todoCategoryBadge {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.75rem;
+    background: #ffebe6;
+    color: #ff5e36;
+    border: 1px solid #ffd1c5;
+    padding: 0.15rem 0.5rem;
+    border-radius: 12px;
+    font-weight: 700;
+    margin-left: 0.8rem;
+    vertical-align: middle;
+}
+
+/* Pagination row style */
+.paginationRow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0eae4;
+}
+
+.paginationInfo {
+    font-size: 0.9rem;
+    color: #8c7e73;
+    font-weight: 600;
+}
+
+.paginationBtn {
+    background: #fcf9f6;
+    border: 1.5px solid #ffd1c5;
+    color: #ff5e36;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.paginationBtn:hover:not(:disabled) {
+    background: #ff5e36;
+    color: #ffffff;
+    border-color: #ff5e36;
+    box-shadow: 0 4px 10px rgba(255, 94, 54, 0.15);
+}
+
+.paginationBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    border-color: #e0d5cb;
+    color: #c4b9ae;
+}

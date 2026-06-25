@@ -1,0 +1,159 @@
+/* Container with soft mint green background */
+.loginContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #a2dec3; /* Mint green background */
+    font-family: 'Inter', 'Outfit', sans-serif;
+    padding: 1rem;
+}
+
+/* White card with rounded corners and soft shadow */
+.loginCard {
+    background: #ffffff;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 360px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    overflow: hidden; /* Clips the top header SVG to the card's border radius */
+    padding-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header container for SVG geometry */
+.headerSvgContainer {
+    width: 100%;
+    height: 150px;
+    position: relative;
+}
+
+/* Content wrapper (title, form, links) */
+.cardContent {
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ff5e36; /* Coral orange */
+}
+
+.errorMessage {
+    background: #ffebe6;
+    border: 1px solid #ffd1c5;
+    color: #ff5e36;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Inputs wrapper */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Input container with icon inside */
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Off-white background, rounded, borderless input fields */
+.input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem; /* Extra left padding for the icon */
+    border-radius: 12px;
+    border: none;
+    background-color: #fcf9f6; /* Very light beige-white */
+    color: #4a3f35;
+    font-size: 1rem;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+.input::placeholder {
+    color: #e0d5cb; /* Light beige-gray placeholder */
+}
+
+.input:focus {
+    background-color: #f7f1eb;
+}
+
+/* Pill-shaped solid orange Login button */
+.button {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 30px; /* Fully rounded/pill-shaped */
+    background-color: #ff5e36; /* Coral orange */
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 0.5rem;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+.button:active {
+    transform: scale(0.98);
+}
+
+/* Links at the bottom */
+.forgotLink {
+    text-align: center;
+    margin-top: 1rem;
+    color: #1a5c53; /* Dark green/teal */
+    font-size: 0.85rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.forgotLink:hover {
+    text-decoration: underline;
+}
+
+.createAccountContainer {
+    text-align: center;
+    margin-top: 3.5rem;
+}
+
+.createAccountLink {
+    color: #1a5c53; /* Dark green/teal */
+    font-size: 0.9rem;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.createAccountLink:hover {
+    text-decoration: underline;
+}
